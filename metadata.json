@@ -1,0 +1,6 @@
+{
+  "name": "Rohit OS",
+  "description": "Personal AI-powered mobile OS shell and native Android cybersecurity diagnostics command centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
